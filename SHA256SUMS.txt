@@ -1,1 +1,1 @@
-9f3631fd93671d66db1da508e2b50301d342bcc2f8df2e0f711209bce4af642f  release/VETCARE.apk
+b2cf78e1a597a01b5447ced8abcfd23cabe2b118732ddcfc312f39db189947df  release/VETCARE.apk
