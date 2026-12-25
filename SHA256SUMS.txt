@@ -1,1 +1,1 @@
-e29cda252134de0dce7bbb2e32f871d3ad33dcf72e7018cdbcc562e6ec4bb51b  VETCARE-1.0.49.apk
+cbb1c92e66b6f16178145b76cfeb5a1e93be737ed1d4019d8a1dcac5b137aa06  VETCARE-1.0.49.apk
